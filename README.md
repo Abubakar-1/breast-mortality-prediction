@@ -158,5 +158,3 @@ Python · pandas · NumPy · scikit-learn · matplotlib · Plotly · Google Cola
 
 **Abubakar Abdulkadir Usman**, MSc Artificial Intelligence and Digital Health, University of Westminster
 GitHub: [Abubakar-1](https://github.com/Abubakar-1)
-#   b r e a s t - m o r t a l i t y - p r e d i c t i o n  
- 
